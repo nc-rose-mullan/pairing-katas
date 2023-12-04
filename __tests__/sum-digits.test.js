@@ -1,4 +1,4 @@
-const sumDigits = require('../katas/sum-digits');
+const sumDigits = require("../katas/sum-digits");
 
 // Tests for sumDigits
 
@@ -32,3 +32,18 @@ const sumDigits = require('../katas/sum-digits');
   
   E.g. sumDigits(10.5) should output 6
 */
+
+describe("sumDigits", function () {
+  test("sumDigits returns the input number when passed a single digit number", () => {
+    expect(sumDigits(9)).toBe(9);
+  });
+  test("sumDigits returns the added numbers when passed a multi digit number", () => {
+    expect(sumDigits(99)).toBe(18);
+  });
+  test("sumDigits returns the added numbers when passed a multi digit number", () => {
+    expect(sumDigits(123)).toBe(6);
+  });
+  test("sumDigits returns the added numbers when passed non-numerical character", () => {
+    expect(sumDigits(10.5)).toBe(6);
+  });
+});
